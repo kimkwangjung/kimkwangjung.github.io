@@ -100,3 +100,4 @@ exclude:
   - README.md
   - CNAME
   - agent.md
+  - writing-agent.md
